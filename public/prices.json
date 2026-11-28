@@ -1,20 +1,20 @@
 {
- "generated": "2026-11-27T12:44:48.936Z",
+ "generated": "2026-11-28T11:59:12.133Z",
  "stores": {
   "rimi": {
-   "updated": "2026-11-27T12:44:48.936Z",
+   "updated": "2026-11-28T11:59:12.133Z",
    "found": 66,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-11-27T12:44:48.936Z",
+   "updated": "2026-11-28T11:59:12.133Z",
    "found": 8,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-11-27T12:44:48.936Z",
-   "found": 6,
+   "updated": "2026-11-28T11:59:12.133Z",
+   "found": 8,
    "total": 79,
    "partial": true
   },
@@ -157,11 +157,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/varskes-produktai/varske/liesa-varske-rimi-smart-0-5-rieb-180-g/p/813690"
    },
    "kiausiniai": {
-    "price": 1.89,
+    "price": 2.95,
     "size": 10,
-    "title": "Kaimiški kiaušiniai RIMI (M dydis), 10 vnt.",
-    "was": 2.39,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/kiausiniai/2---ant-kraiko-laikomu-vistu-kiausiniai-/kaimiski-kiausiniai-rimi-m-dydis-10-vnt-/p/803267"
+    "title": "Laisvai laikomų vištų kiaušiniai RIMI,10 vnt.",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/kiausiniai/1---laisvai-laikomu-vistu-kiausiniai-/laisvai-laikomu-vistu-kiausiniai-rimi-10-vnt-/p/813719"
    },
    "sviestas": {
     "price": 1.49,
@@ -273,10 +272,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 1.53,
+    "price": 0.5,
     "size": 1000,
-    "title": "Žaliosios paprikos (80+ mm), 1 kl., 1 kg",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/zaliosios-paprikos-80-mm-1-kl-1-kg/p/269169"
+    "title": "Raudonos aitriosios paprikos, 1kl.,1kg",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raudonos-aitriosios-paprikos-1kl-1kg/p/210112"
    },
    "cukinijos": {
     "price": 1.99,
@@ -502,29 +501,44 @@
     "was": 0.45,
     "url": "https://www.lidl.lt/p/raudonieji-burokeliai/p11029663"
    },
+   "kopustas": {
+    "price": 1.49,
+    "size": 1000,
+    "title": "Švieži kopūstai, 1 kg",
+    "was": 1.99,
+    "url": "https://www.lidl.lt/p/sviezi-kopustai/p11214422"
+   },
+   "pomidorai": {
+    "price": 0.99,
+    "size": 250,
+    "title": "Vynuoginiai pomidorai, 250 g",
+    "was": 1.99,
+    "url": "https://www.lidl.lt/p/vynuoginiai-pomidorai/p11029790"
+   },
+   "grietine": {
+    "price": 0.79,
+    "size": 200,
+    "title": "Pilos Grietinė 30 %, 200 g",
+    "was": 0.99,
+    "url": "https://www.lidl.lt/p/pilos-grietine-30/p11593027"
+   },
    "pienas": {
     "price": 0.69,
     "size": 1000,
     "title": "Pilos Pienas, 1 l",
     "url": "https://www.lidl.lt/p/pilos-pienas/p11432516"
    },
-   "suris": {
-    "price": 7.99,
-    "size": 1000,
-    "title": "Milbona Edamo sūris riekelėmis, 1000 g",
-    "url": "https://www.lidl.lt/p/milbona-edamo-suris-riekelemis/p11000491"
+   "varske": {
+    "price": 2.59,
+    "size": 500,
+    "title": "Varškė, 500 g",
+    "url": "https://www.lidl.lt/p/varske/p11594329"
    },
    "medus": {
     "price": 9.99,
     "size": 500,
     "title": "Deluxe Akacijų medus su koriu, 500 g",
     "url": "https://www.lidl.lt/p/deluxe-akaciju-medus-su-koriu/p11030805"
-   },
-   "kumpis": {
-    "price": 3.99,
-    "size": 150,
-    "title": "Deluxe Serrano kumpis „Gran Reserva“, 150 g",
-    "url": "https://www.lidl.lt/p/deluxe-serrano-kumpis-gran-reserva/p11274013"
    }
   },
   "iki": {

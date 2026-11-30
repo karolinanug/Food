@@ -1,20 +1,20 @@
 {
- "generated": "2026-11-29T12:10:51.417Z",
+ "generated": "2026-11-30T13:58:47.292Z",
  "stores": {
   "rimi": {
-   "updated": "2026-11-29T12:10:51.417Z",
-   "found": 66,
+   "updated": "2026-11-30T13:58:47.292Z",
+   "found": 68,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-11-29T12:10:51.417Z",
+   "updated": "2026-11-30T13:58:47.292Z",
    "found": 8,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-11-29T12:10:51.417Z",
-   "found": 8,
+   "updated": "2026-11-30T13:58:47.292Z",
+   "found": 4,
    "total": 79,
    "partial": true
   },
@@ -118,6 +118,18 @@
     "size": 200,
     "title": "Š. rūk. kiaul. šoninės kubeliai MORLINY, 200g",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/saltai-rukyti-mesos-gaminiai/s-ruk-kiaul-sonines-kubeliai-morliny-200g/p/999202"
+   },
+   "vist_file": {
+    "price": 4.01,
+    "size": 1000,
+    "title": "K.r. vištų šlaunelės MORLINY vak., I r., 1kg",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/karstai-rukyti-mesos-gaminiai/k-r-vistu-slauneles-morliny-vak-i-r-1kg/p/287069"
+   },
+   "vist_blauzdeles": {
+    "price": 3.33,
+    "size": 1000,
+    "title": "K.r. vištų blauzdelės MORLINY vak., I r., 1kg",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/karstai-rukyti-mesos-gaminiai/k-r-vistu-blauzdeles-morliny-vak-i-r-1kg/p/287065"
    },
    "lasisa": {
     "price": 2.99,
@@ -487,20 +499,6 @@
    }
   },
   "lidl": {
-   "morkos": {
-    "price": 0.29,
-    "size": 1000,
-    "title": "Morkos, 1 kg",
-    "was": 0.59,
-    "url": "https://www.lidl.lt/p/morkos/p11151140"
-   },
-   "burokeliai": {
-    "price": 0.35,
-    "size": 1000,
-    "title": "Raudonieji burokėliai, 1 kg",
-    "was": 0.45,
-    "url": "https://www.lidl.lt/p/raudonieji-burokeliai/p11029663"
-   },
    "kopustas": {
     "price": 1.49,
     "size": 1000,
@@ -521,18 +519,6 @@
     "title": "Pilos Grietinė 30 %, 200 g",
     "was": 0.99,
     "url": "https://www.lidl.lt/p/pilos-grietine-30/p11593027"
-   },
-   "pienas": {
-    "price": 0.69,
-    "size": 1000,
-    "title": "Pilos Pienas, 1 l",
-    "url": "https://www.lidl.lt/p/pilos-pienas/p11432516"
-   },
-   "varske": {
-    "price": 2.59,
-    "size": 500,
-    "title": "Varškė, 500 g",
-    "url": "https://www.lidl.lt/p/varske/p11594329"
    },
    "medus": {
     "price": 9.99,

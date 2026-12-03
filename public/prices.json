@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-01T21:31:48.167Z",
+ "generated": "2026-12-03T02:39:28.571Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-01T21:31:48.167Z",
+   "updated": "2026-12-03T02:39:28.571Z",
    "found": 67,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-01T21:31:48.167Z",
-   "found": 11,
+   "updated": "2026-12-03T02:39:28.571Z",
+   "found": 15,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-01T21:31:48.167Z",
+   "updated": "2026-12-03T02:39:28.571Z",
    "found": 4,
    "total": 79,
    "partial": true
@@ -28,7 +28,7 @@
  "offers": {
   "rimi": {
    "bulves": {
-    "price": 0.72,
+    "price": 0.62,
     "size": 1000,
     "title": "Liet. bulvės GALA/PAROL, kl. 2, d. 45+, 1 kg",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/bulves/liet-bulves-gala-parol-kl-2-d-45-1-kg/p/244679"
@@ -47,7 +47,7 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/morkos/lietuviskos-plautos-morkos-1-kg/p/272768"
    },
    "cesnakai": {
-    "price": 3.49,
+    "price": 3.45,
     "size": 1000,
     "title": "Česnakai, kg",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/svogunai-porai-ir-cesnakai/cesnakai-kg/p/913651",
@@ -84,7 +84,7 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/pomidorai/juodieji-pomidorai-kumato-57-67-mm-1kl-1kg/p/295995"
    },
    "pievagrybiai": {
-    "price": 2.69,
+    "price": 2.79,
     "size": 500,
     "title": "Pievagrybiai GRILL, 500 g",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/grybai/pievagrybiai-grill-500-g/p/966993"
@@ -280,10 +280,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 1.53,
-    "size": 1000,
-    "title": "Žaliosios paprikos (80+ mm), 1 kl., 1 kg",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/zaliosios-paprikos-80-mm-1-kl-1-kg/p/269169"
+    "price": 1.89,
+    "size": 200,
+    "title": "Mažosios paprikos RIMI, 1 kl., 200 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/mazosios-paprikos-rimi-1-kl-200-g/p/296792"
    },
    "cukinijos": {
     "price": 0.99,
@@ -453,6 +453,13 @@
     "was": 1.99,
     "url": "https://www.maxima.lt/pasiulymai"
    },
+   "pomidorai": {
+    "price": 0.99,
+    "size": 250,
+    "title": "Smulkiavaisiai slyviniai pomidorai, fasuoti, 250 g",
+    "was": 1.49,
+    "url": "https://www.maxima.lt/pasiulymai"
+   },
    "silke": {
     "price": 1.39,
     "size": 210,
@@ -465,6 +472,20 @@
     "size": 400,
     "title": "Natūrali ŽEMAITIJOS grietinė, 30 % rieb., 400 g",
     "was": 1.89,
+    "url": "https://www.maxima.lt/pasiulymai"
+   },
+   "varske": {
+    "price": 2.99,
+    "size": 400,
+    "title": "Pusriebė DVARO varškė, 9 % rieb., 400 g",
+    "was": 3.99,
+    "url": "https://www.maxima.lt/pasiulymai"
+   },
+   "kiausiniai": {
+    "price": 1.79,
+    "size": 10,
+    "title": "Ant kraiko laikomų vištų kiaušiniai WELL DONE, A klasė, 1 dėž. (10 vnt.)",
+    "was": 2.59,
     "url": "https://www.maxima.lt/pasiulymai"
    },
    "sviestas": {
@@ -493,6 +514,12 @@
     "size": 400,
     "title": "Konservuoti smulkinti lupti pomidorai WELL DONE, 3 rūšių, 400 g",
     "was": 1.19,
+    "url": "https://www.maxima.lt/pasiulymai"
+   },
+   "cukrus": {
+    "price": 1.39,
+    "size": 1000,
+    "title": "PANEVĖŽIO cukrus PLIUS, 2 pak. × 1 kg",
     "url": "https://www.maxima.lt/pasiulymai"
    },
    "aliejus": {

@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-03T02:39:28.571Z",
+ "generated": "2026-12-04T04:33:17.238Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-03T02:39:28.571Z",
-   "found": 67,
+   "updated": "2026-12-04T04:33:17.238Z",
+   "found": 66,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-03T02:39:28.571Z",
+   "updated": "2026-12-04T04:33:17.238Z",
    "found": 15,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-03T02:39:28.571Z",
+   "updated": "2026-12-04T04:33:17.238Z",
    "found": 4,
    "total": 79,
    "partial": true
@@ -118,12 +118,6 @@
     "size": 200,
     "title": "Š. rūk. kiaul. šoninės kubeliai MORLINY, 200g",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/saltai-rukyti-mesos-gaminiai/s-ruk-kiaul-sonines-kubeliai-morliny-200g/p/999202"
-   },
-   "vist_blauzdeles": {
-    "price": 3.33,
-    "size": 1000,
-    "title": "K.r. vištų blauzdelės MORLINY vak., I r., 1kg",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/karstai-rukyti-mesos-gaminiai/k-r-vistu-blauzdeles-morliny-vak-i-r-1kg/p/287065"
    },
    "lasisa": {
     "price": 13.99,
@@ -432,10 +426,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/prieskoniai-ir-zoleles/kario-prieskoniai-rimi-25g/p/814493"
    },
    "paprika_malta": {
-    "price": 1.35,
-    "size": 60,
-    "title": "Malta saldžioji paprika TASTE FROM GARDEN,60g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/prieskoniai-ir-zoleles/malta-saldzioji-paprika-taste-from-garden-60g/p/1005587"
+    "price": 0.8,
+    "size": 25,
+    "title": "Malta raudonoji saldžioji paprika SALDVA, 25g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/pipirai/malta-raudonoji-saldzioji-paprika-saldva-25g/p/154786"
    }
   },
   "barbora": {

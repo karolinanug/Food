@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-04T04:33:17.238Z",
+ "generated": "2026-12-05T12:14:58.277Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-04T04:33:17.238Z",
+   "updated": "2026-12-05T12:14:58.277Z",
    "found": 66,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-04T04:33:17.238Z",
+   "updated": "2026-12-05T12:14:58.277Z",
    "found": 15,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-04T04:33:17.238Z",
-   "found": 4,
+   "updated": "2026-12-05T12:14:58.277Z",
+   "found": 7,
    "total": 79,
    "partial": true
   },
@@ -170,11 +170,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/sviestas/sviestas/sviestas-rimi-82-riebumo-200-g/p/817284"
    },
    "suris": {
-    "price": 2.39,
-    "size": 200,
-    "title": "Ekol. fermentinis sūris DVARO, 50 %, 200 g",
-    "was": 2.89,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fermentiniai-suriai/ekol-fermentinis-suris-dvaro-50-200-g/p/4008443"
+    "price": 2.69,
+    "size": 240,
+    "title": "Ferment. Rokiškio NAMINIS sūris, 45 %, 240 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fermentiniai-suriai/ferment-rokiskio-naminis-suris-45-240-g/p/281140"
    },
    "juoda_duona": {
     "price": 1.16,
@@ -274,10 +273,11 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 1.89,
-    "size": 200,
-    "title": "Mažosios paprikos RIMI, 1 kl., 200 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/mazosios-paprikos-rimi-1-kl-200-g/p/296792"
+    "price": 0.3,
+    "size": 1000,
+    "title": "Raudonos aitriosios paprikos, 1kl.,1kg",
+    "was": 9.99,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raudonos-aitriosios-paprikos-1kl-1kg/p/210112"
    },
    "cukinijos": {
     "price": 0.99,
@@ -360,10 +360,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/augaliniai-produktai/augaliniai-gerimai/augaliniai-gerimai/ekol-avizu-gerimas-salling-veggie-1-l/p/816757"
    },
    "batonas": {
-    "price": 0.32,
-    "size": 300,
-    "title": "Raikytas batonas RIMI SMART, 300 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-batonas-rimi-smart-300-g/p/814929"
+    "price": 0.99,
+    "size": 500,
+    "title": "Raikytas pieniškas XXL batonas, 500 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-pieniskas-xxl-batonas-500-g/p/998793"
    },
    "lesiai": {
     "price": 1.79,
@@ -426,10 +426,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/prieskoniai-ir-zoleles/kario-prieskoniai-rimi-25g/p/814493"
    },
    "paprika_malta": {
-    "price": 0.8,
-    "size": 25,
-    "title": "Malta raudonoji saldžioji paprika SALDVA, 25g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/pipirai/malta-raudonoji-saldzioji-paprika-saldva-25g/p/154786"
+    "price": 1.35,
+    "size": 60,
+    "title": "Malta saldžioji paprika TASTE FROM GARDEN,60g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/prieskoniai/prieskoniai-ir-zoleles/malta-saldzioji-paprika-taste-from-garden-60g/p/1005587"
    }
   },
   "barbora": {
@@ -547,11 +547,18 @@
     "url": "https://www.lidl.lt/p/sviezi-kopustai/p11214422"
    },
    "pomidorai": {
-    "price": 0.99,
-    "size": 250,
-    "title": "Vynuoginiai pomidorai, 250 g",
-    "was": 1.99,
-    "url": "https://www.lidl.lt/p/vynuoginiai-pomidorai/p11029790"
+    "price": 3.49,
+    "size": 1000,
+    "title": "Dryžuotieji pomidorai, 1 kg",
+    "was": 5.49,
+    "url": "https://www.lidl.lt/p/dryzuotieji-pomidorai/p11029576"
+   },
+   "lasisa": {
+    "price": 12.49,
+    "size": 1000,
+    "title": "ŠVIEŽIA ŽUVIS Atlantinės lašišos filė, 1 kg",
+    "was": 16.99,
+    "url": "https://www.lidl.lt/p/sviezia-zuvis-atlantines-lasisos-file/p11461522"
    },
    "grietine": {
     "price": 0.79,
@@ -559,6 +566,18 @@
     "title": "Pilos Grietinė 30 %, 200 g",
     "was": 0.99,
     "url": "https://www.lidl.lt/p/pilos-grietine-30/p11593027"
+   },
+   "sviestas": {
+    "price": 0.79,
+    "size": 170,
+    "title": "Pilos Sviestas 82 %, 170 g",
+    "url": "https://www.lidl.lt/p/pilos-sviestas-82/p11462903"
+   },
+   "cukrus": {
+    "price": 0.55,
+    "size": 1000,
+    "title": "Cukrus, 1 kg",
+    "url": "https://www.lidl.lt/p/cukrus/p11461764"
    },
    "medus": {
     "price": 9.99,

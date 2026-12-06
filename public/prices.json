@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-05T12:14:58.277Z",
+ "generated": "2026-12-06T12:12:04.754Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-05T12:14:58.277Z",
-   "found": 66,
+   "updated": "2026-12-06T12:12:04.754Z",
+   "found": 65,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-05T12:14:58.277Z",
+   "updated": "2026-12-06T12:12:04.754Z",
    "found": 15,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-05T12:14:58.277Z",
+   "updated": "2026-12-06T12:12:04.754Z",
    "found": 7,
    "total": 79,
    "partial": true
@@ -170,10 +170,11 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/sviestas/sviestas/sviestas-rimi-82-riebumo-200-g/p/817284"
    },
    "suris": {
-    "price": 2.69,
-    "size": 240,
-    "title": "Ferment. Rokiškio NAMINIS sūris, 45 %, 240 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fermentiniai-suriai/ferment-rokiskio-naminis-suris-45-240-g/p/281140"
+    "price": 2.39,
+    "size": 200,
+    "title": "Ekol. fermentinis sūris DVARO, 50 %, 200 g",
+    "was": 2.89,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fermentiniai-suriai/ekol-fermentinis-suris-dvaro-50-200-g/p/4008443"
    },
    "juoda_duona": {
     "price": 1.16,
@@ -273,18 +274,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 0.3,
-    "size": 1000,
-    "title": "Raudonos aitriosios paprikos, 1kl.,1kg",
-    "was": 9.99,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raudonos-aitriosios-paprikos-1kl-1kg/p/210112"
-   },
-   "cukinijos": {
-    "price": 0.99,
+    "price": 1.89,
     "size": 200,
-    "title": "Ekol. žalios cukinijos RIMI ECO, 1 vnt.",
-    "was": 1.99,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/moliugai-ir-cukinijos/ekol-zalios-cukinijos-rimi-eco-1-vnt-/p/916576"
+    "title": "Mažosios paprikos RIMI, 1 kl., 200 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/mazosios-paprikos-rimi-1-kl-200-g/p/296792"
    },
    "brokoliai": {
     "price": 1.65,

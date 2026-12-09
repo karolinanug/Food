@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-08T14:40:00.939Z",
+ "generated": "2026-12-09T16:59:51.864Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-08T14:40:00.939Z",
+   "updated": "2026-12-09T16:59:51.864Z",
    "found": 66,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-08T14:40:00.939Z",
-   "found": 12,
+   "updated": "2026-12-09T16:59:51.864Z",
+   "found": 11,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-08T14:40:00.939Z",
+   "updated": "2026-12-09T16:59:51.864Z",
    "found": 6,
    "total": 79,
    "partial": true
@@ -41,10 +41,10 @@
     "loose": true
    },
    "morkos": {
-    "price": 0.89,
-    "size": 500,
-    "title": "Fasuotos plautos morkos NKP, 500 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/morkos/fasuotos-plautos-morkos-nkp-500-g/p/934118"
+    "price": 0.32,
+    "size": 1000,
+    "title": "Lietuviškos plautos morkos, 1 kg",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/morkos/lietuviskos-plautos-morkos-1-kg/p/272768"
    },
    "cesnakai": {
     "price": 3.45,
@@ -120,10 +120,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/saltai-rukyti-mesos-gaminiai/s-ruk-kiaul-sonines-kubeliai-morliny-200g/p/999202"
    },
    "lasisa": {
-    "price": 3.59,
-    "size": 100,
-    "title": "Š. rūk. pjaust. atl. lašišos filė RIMI, 100 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-zuvies-gaminiai/apdorota-zuvis/s-ruk-pjaust-atl-lasisos-file-rimi-100-g/p/810344"
+    "price": 12,
+    "size": 1000,
+    "title": "Atšaldyta atlantinių lašišų filė, 1 kg",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezios-zuvys-ir-juru-gerybes/zuvu-file/atsaldyta-atlantiniu-lasisu-file-1-kg/p/813296"
    },
    "silke": {
     "price": 1.29,
@@ -184,8 +184,8 @@
    "dziuvesiai": {
     "price": 1.99,
     "size": 350,
-    "title": "Auksaspalviai džiūvėsėliai CITY TASTE, 350 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duonos-pakaitalai/malti-dziuveseliai/auksaspalviai-dziuveseliai-city-taste-350-g/p/1014224"
+    "title": "Džiūvėsėliai su paprika CITY TASTE, 350g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duonos-pakaitalai/malti-dziuveseliai/dziuveseliai-su-paprika-city-taste-350g/p/1013005"
    },
    "grikiai": {
     "price": 1.69,
@@ -272,10 +272,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 1.89,
-    "size": 200,
-    "title": "Mažosios paprikos RIMI, 1 kl., 200 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/mazosios-paprikos-rimi-1-kl-200-g/p/296792"
+    "price": 0.5,
+    "size": 1000,
+    "title": "Raudonos aitriosios paprikos, 1kl.,1kg",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raudonos-aitriosios-paprikos-1kl-1kg/p/210112"
    },
    "cukinijos": {
     "price": 1.99,
@@ -435,13 +435,6 @@
     "size": 1000,
     "title": "Svogūnai, 1 kg",
     "was": 0.45,
-    "url": "https://www.maxima.lt/pasiulymai"
-   },
-   "agurkai": {
-    "price": 1.19,
-    "size": 1000,
-    "title": "Ilgavaisis agurkas, fasuotas, 1 kg",
-    "was": 1.35,
     "url": "https://www.maxima.lt/pasiulymai"
    },
    "pomidorai": {

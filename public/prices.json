@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-09T16:59:51.864Z",
+ "generated": "2026-12-10T18:33:18.806Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-09T16:59:51.864Z",
+   "updated": "2026-12-10T18:33:18.806Z",
    "found": 66,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-09T16:59:51.864Z",
-   "found": 11,
+   "updated": "2026-12-10T18:33:18.806Z",
+   "found": 12,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-09T16:59:51.864Z",
+   "updated": "2026-12-10T18:33:18.806Z",
    "found": 6,
    "total": 79,
    "partial": true
@@ -272,10 +272,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 0.5,
-    "size": 1000,
-    "title": "Raudonos aitriosios paprikos, 1kl.,1kg",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raudonos-aitriosios-paprikos-1kl-1kg/p/210112"
+    "price": 1.89,
+    "size": 200,
+    "title": "Mažosios paprikos RIMI, 1 kl., 200 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/mazosios-paprikos-rimi-1-kl-200-g/p/296792"
    },
    "cukinijos": {
     "price": 1.99,
@@ -357,10 +357,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/augaliniai-produktai/augaliniai-gerimai/augaliniai-gerimai/ekol-avizu-gerimas-salling-veggie-1-l/p/816757"
    },
    "batonas": {
-    "price": 0.32,
-    "size": 300,
-    "title": "Raikytas batonas RIMI SMART, 300 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-batonas-rimi-smart-300-g/p/814929"
+    "price": 0.99,
+    "size": 500,
+    "title": "Raikytas pieniškas XXL batonas, 500 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-pieniskas-xxl-batonas-500-g/p/998793"
    },
    "lesiai": {
     "price": 1.79,
@@ -477,6 +477,13 @@
     "size": 500,
     "title": "Pusriebė varškė WELL DONE, 9 % rieb., 500 g",
     "was": 3.49,
+    "url": "https://www.maxima.lt/pasiulymai"
+   },
+   "sviestas": {
+    "price": 1.29,
+    "size": 200,
+    "title": "Saldžios grietinėlės ŽEMAITIJOS sviestas, 82 % rieb., 200 g",
+    "was": 1.69,
     "url": "https://www.maxima.lt/pasiulymai"
    },
    "suris": {

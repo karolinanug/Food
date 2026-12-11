@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-10T18:33:18.806Z",
+ "generated": "2026-12-11T19:50:17.363Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-10T18:33:18.806Z",
-   "found": 66,
+   "updated": "2026-12-11T19:50:17.363Z",
+   "found": 65,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-10T18:33:18.806Z",
+   "updated": "2026-12-11T19:50:17.363Z",
    "found": 12,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-10T18:33:18.806Z",
+   "updated": "2026-12-11T19:50:17.363Z",
    "found": 6,
    "total": 79,
    "partial": true
@@ -272,16 +272,11 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 1.89,
-    "size": 200,
-    "title": "Mažosios paprikos RIMI, 1 kl., 200 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/mazosios-paprikos-rimi-1-kl-200-g/p/296792"
-   },
-   "cukinijos": {
-    "price": 1.99,
-    "size": 200,
-    "title": "Ekol. žalios cukinijos RIMI ECO, 1 vnt.",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/moliugai-ir-cukinijos/ekol-zalios-cukinijos-rimi-eco-1-vnt-/p/916576"
+    "price": 1.28,
+    "size": 1000,
+    "title": "Baltosios paprikos, 1 kl., 1 kg",
+    "was": 2.99,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/baltosios-paprikos-1-kl-1-kg/p/221465"
    },
    "brokoliai": {
     "price": 1.69,
@@ -447,7 +442,7 @@
    "sonine": {
     "price": 9.99,
     "size": 1000,
-    "title": "Šaltai rūkyta kiaulIenos šoninė BIOVELA, fasuota, I r., 1 kg",
+    "title": "Šaltai rūkyta kiaulienos šoninė BIOVELA, fasuota, I r., 1 kg",
     "was": 12.99,
     "url": "https://www.maxima.lt/pasiulymai"
    },

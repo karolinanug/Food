@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-12T18:32:34.615Z",
+ "generated": "2026-12-13T18:00:02.707Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-12T18:32:34.615Z",
+   "updated": "2026-12-13T18:00:02.707Z",
    "found": 65,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-12T18:32:34.615Z",
+   "updated": "2026-12-13T18:00:02.707Z",
    "found": 12,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-12T18:32:34.615Z",
+   "updated": "2026-12-13T18:00:02.707Z",
    "found": 8,
    "total": 79,
    "partial": true
@@ -272,10 +272,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 0.5,
-    "size": 1000,
-    "title": "Raudonos aitriosios paprikos, 1kl.,1kg",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raudonos-aitriosios-paprikos-1kl-1kg/p/210112"
+    "price": 1.89,
+    "size": 200,
+    "title": "Mažosios paprikos RIMI, 1 kl., 200 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/mazosios-paprikos-rimi-1-kl-200-g/p/296792"
    },
    "brokoliai": {
     "price": 1.69,

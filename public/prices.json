@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-14T19:39:16.667Z",
+ "generated": "2026-12-15T23:26:52.321Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-14T19:39:16.667Z",
+   "updated": "2026-12-15T23:26:52.321Z",
    "found": 67,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-14T19:39:16.667Z",
-   "found": 11,
+   "updated": "2026-12-15T23:26:52.321Z",
+   "found": 15,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-14T19:39:16.667Z",
+   "updated": "2026-12-15T23:26:52.321Z",
    "found": 6,
    "total": 79,
    "partial": true
@@ -28,7 +28,7 @@
  "offers": {
   "rimi": {
    "bulves": {
-    "price": 0.62,
+    "price": 0.64,
     "size": 1000,
     "title": "Liet. bulvės GALA/PAROL, kl. 2, d. 45+, 1 kg",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/bulves/liet-bulves-gala-parol-kl-2-d-45-1-kg/p/244679"
@@ -41,7 +41,7 @@
     "loose": true
    },
    "morkos": {
-    "price": 0.32,
+    "price": 0.33,
     "size": 1000,
     "title": "Lietuviškos plautos morkos, 1 kg",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/morkos/lietuviskos-plautos-morkos-1-kg/p/272768"
@@ -72,9 +72,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/kopustai/lietuviski-baltaguziai-kopustai-1-kg/p/244676"
    },
    "agurkai": {
-    "price": 0.99,
+    "price": 0.95,
     "size": 300,
     "title": "Ilgavaisis agurkas RIMI, 300g",
+    "was": 0.99,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/agurkai/ilgavaisis-agurkas-rimi-300g/p/815307"
    },
    "pomidorai": {
@@ -90,7 +91,7 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/grybai/pievagrybiai-grill-500-g/p/966993"
    },
    "obuoliai": {
-    "price": 0.49,
+    "price": 0.5,
     "size": 1000,
     "title": "Obuoliai Champion, 1 kl., 1 kg",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/vaisiai-ir-uogos/obuoliai-/obuoliai-champion-1-kl-1-kg/p/269163"
@@ -126,10 +127,11 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/karstai-rukyti-mesos-gaminiai/k-r-vistu-blauzdeles-morliny-vak-i-r-1kg/p/287065"
    },
    "lasisa": {
-    "price": 3.59,
-    "size": 100,
-    "title": "Š. rūk. pjaust. atl. lašišos filė RIMI, 100 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-zuvies-gaminiai/apdorota-zuvis/s-ruk-pjaust-atl-lasisos-file-rimi-100-g/p/810344"
+    "price": 3.39,
+    "size": 160,
+    "title": "Š. rūk. atl. lašišų filė su oda ZIGMAS, 160 g",
+    "was": 5.69,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-zuvies-gaminiai/apdorota-zuvis/s-ruk-atl-lasisu-file-su-oda-zigmas-160-g/p/909738"
    },
    "silke": {
     "price": 1.29,
@@ -138,10 +140,11 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-zuvies-gaminiai/silkes-ir-ju-gaminiai-/atlant-silkiu-file-su-priesk-aliejuje-1-kg/p/900856"
    },
    "grietine": {
-    "price": 1.49,
+    "price": 1.39,
     "size": 400,
-    "title": "Grietinė RIMI SMART, 30 % rieb., 400 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/grietine-ir-grietinele/grietine-/grietine-rimi-smart-30-rieb-400-g/p/814672"
+    "title": "ŽEMAITIJOS jogurtinė grietinė, 10 %, 400 g",
+    "was": 1.79,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/grietine-ir-grietinele/grietine-/zemaitijos-jogurtine-grietine-10-400-g/p/272612"
    },
    "kefyras": {
     "price": 1.89,
@@ -156,16 +159,18 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/pienas/pasterizuotas-pienas/pienas-rimi-smart-2-5-1-l/p/814150"
    },
    "varske": {
-    "price": 0.69,
-    "size": 180,
-    "title": "Liesa varškė RIMI SMART, 0,5 % rieb., 180 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/varskes-produktai/varske/liesa-varske-rimi-smart-0-5-rieb-180-g/p/813690"
+    "price": 1.86,
+    "size": 1000,
+    "title": "Džiovintas DVARO varškės sūris, 20 %, 1 kg",
+    "was": 29.19,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/varskes-produktai/varskes-suriai/dziovintas-dvaro-varskes-suris-20-1-kg/p/225630"
    },
    "kiausiniai": {
-    "price": 2.95,
+    "price": 2.35,
     "size": 10,
-    "title": "Laisvai laikomų vištų kiaušiniai RIMI,10 vnt.",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/kiausiniai/1---laisvai-laikomu-vistu-kiausiniai-/laisvai-laikomu-vistu-kiausiniai-rimi-10-vnt-/p/813719"
+    "title": "Kiaušiniai ZUJŲ PAUKŠTYNAS, L, 10 vnt.",
+    "was": 2.95,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/kiausiniai/2---ant-kraiko-laikomu-vistu-kiausiniai-/kiausiniai-zuju-paukstynas-l-10-vnt-/p/4006557"
    },
    "sviestas": {
     "price": 1.49,
@@ -174,17 +179,15 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/sviestas/sviestas/sviestas-rimi-82-riebumo-200-g/p/817284"
    },
    "suris": {
-    "price": 2.19,
-    "size": 200,
-    "title": "Sūris GERMANTAS GOUDA, 45 % rieb., 200 g",
-    "was": 2.79,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fermentiniai-suriai/suris-germantas-gouda-45-rieb-200-g/p/998789"
+    "price": 2.69,
+    "size": 240,
+    "title": "Ferment. Rokiškio NAMINIS sūris, 45 %, 240 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fermentiniai-suriai/ferment-rokiskio-naminis-suris-45-240-g/p/281140"
    },
    "juoda_duona": {
-    "price": 1.16,
+    "price": 1.45,
     "size": 500,
     "title": "Duona su raugu ir rugin. miltais MORTA, 500 g",
-    "was": 1.45,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/sviesi-duona/duona-su-raugu-ir-rugin-miltais-morta-500-g/p/4004508"
    },
    "dziuvesiai": {
@@ -278,10 +281,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 1.89,
-    "size": 200,
-    "title": "Mažosios paprikos RIMI, 1 kl., 200 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/mazosios-paprikos-rimi-1-kl-200-g/p/296792"
+    "price": 1,
+    "size": 1000,
+    "title": "Raudonos aitriosios paprikos, 1kl.,1kg",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raudonos-aitriosios-paprikos-1kl-1kg/p/210112"
    },
    "cukinijos": {
     "price": 1.99,
@@ -290,10 +293,11 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/moliugai-ir-cukinijos/ekol-zalios-cukinijos-rimi-eco-1-vnt-/p/916576"
    },
    "brokoliai": {
-    "price": 1.69,
-    "size": 350,
-    "title": "Brokolis RIMI, 350 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/kopustai/brokolis-rimi-350-g/p/978280"
+    "price": 1.49,
+    "size": 250,
+    "title": "Ekologiškas brokolis Rimi Eco, 1 vnt",
+    "was": 1.95,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/kopustai/ekologiskas-brokolis-rimi-eco-1-vnt/p/947069"
    },
    "spinatai": {
     "price": 1.89,
@@ -308,7 +312,7 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/vaisiai-ir-uogos/bananai/bananai-cavendish-20-cm-1kg/p/270939"
    },
    "imbieras": {
-    "price": 0.89,
+    "price": 0.91,
     "size": 1000,
     "title": "Imbierų šaknys, 1kg",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/burokeliai-ir-kiti-sakniavaisiai/imbieru-saknys-1kg/p/276593"
@@ -320,10 +324,9 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/ekolog-vistienos-krutineles-file-rimi-260-g/p/815168"
    },
    "kalakutienos_farsas": {
-    "price": 2.69,
+    "price": 3.79,
     "size": 500,
     "title": "Kalakutienos faršas RIMI, 500 g",
-    "was": 3.79,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/malta-mesa/kalakutienos-farsas-rimi-500-g/p/809287"
    },
    "menke": {
@@ -333,9 +336,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldytas-maistas/saldyta-mesa-zuvis-ir-juru-gerybes/saldyta-zuvis/al-rud-menkiu-file-northland-msc-800-g/p/814567"
    },
    "kumpis": {
-    "price": 1.99,
+    "price": 1.49,
     "size": 90,
     "title": "Virt.kalakut. kumpis griež. BIOVELA, Ir., 90g",
+    "was": 1.99,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/virti-ir-kepti-mesos-gaminiai/virt-kalakut-kumpis-griez-biovela-ir-90g/p/292391"
    },
    "desreles": {
@@ -351,9 +355,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/jogurtai-ir-desertai/geriamieji-jogurtai/naturalus-jogurtas-rimi-smart-be-lakt-1kg/p/815148"
    },
    "mocarela": {
-    "price": 1.29,
+    "price": 0.99,
     "size": 125,
     "title": "Mocarelos sūris FORMAGIA 125g",
+    "was": 1.29,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fetos-ir-mocarelos-suriai/mocarelos-suris-formagia-125g/p/292575"
    },
    "aviziu_gerimas": {
@@ -436,25 +441,32 @@
    }
   },
   "barbora": {
-   "svogunai": {
-    "price": 0.35,
+   "morkos": {
+    "price": 0.33,
     "size": 1000,
-    "title": "Svogūnai, 1 kg",
-    "was": 0.45,
+    "title": "Plautos morkos, 1 kg",
+    "was": 0.59,
+    "url": "https://www.maxima.lt/pasiulymai"
+   },
+   "cesnakai": {
+    "price": 1.69,
+    "size": 110,
+    "title": "Kalakutienos kumpis; šaltai rūkytas česnakinis saliamis BIOVELA, 2 rūšių, I r; II r., 90–110 g",
+    "was": 1.99,
     "url": "https://www.maxima.lt/pasiulymai"
    },
    "pomidorai": {
-    "price": 1.99,
-    "size": 500,
-    "title": "Maži slyviniai pomidorai kibirėlyje, fasuoti, 500 g",
-    "was": 2.49,
+    "price": 3.59,
+    "size": 1000,
+    "title": "Juodieji pomidorai, 1 kg",
+    "was": 4.15,
     "url": "https://www.maxima.lt/pasiulymai"
    },
-   "sonine": {
-    "price": 9.99,
+   "obuoliai": {
+    "price": 0.99,
     "size": 1000,
-    "title": "Šaltai rūkyta kiaulienos šoninė BIOVELA, fasuota, I r., 1 kg",
-    "was": 12.99,
+    "title": "Lietuviški obuoliai LINKĖJIMAI IŠ KAIMO, fasuoti, 1 kg",
+    "was": 1.49,
     "url": "https://www.maxima.lt/pasiulymai"
    },
    "lasisa": {
@@ -465,51 +477,73 @@
     "url": "https://www.maxima.lt/pasiulymai"
    },
    "silke": {
-    "price": 1.39,
+    "price": 1.48,
     "size": 240,
-    "title": "Sūdyta skandinaviška silkių filė WELL DONE, 3 rūšių, 190–240 g",
-    "was": 1.89,
+    "title": "ZIGMAS MATJES silkių filė aliejuje, 240 g",
+    "was": 2.49,
     "url": "https://www.maxima.lt/pasiulymai"
    },
    "grietine": {
-    "price": 1.79,
-    "size": 400,
-    "title": "ROKIŠKIO NAMINĖ grietinė, 30 % rieb., 400 g",
-    "was": 1.99,
+    "price": 1.89,
+    "size": 380,
+    "title": "DVARO grietinė, 30 % rieb., 380 g",
+    "was": 2.19,
     "url": "https://www.maxima.lt/pasiulymai"
    },
    "varske": {
-    "price": 2.99,
-    "size": 500,
-    "title": "Pusriebė varškė WELL DONE, 9 % rieb., 500 g",
-    "was": 3.49,
+    "price": 2.89,
+    "size": 1000,
+    "title": "Varškė PRÉSIDENT, 6,5 % rieb., 1 kg",
+    "was": 3.69,
+    "url": "https://www.maxima.lt/pasiulymai"
+   },
+   "kiausiniai": {
+    "price": 2.09,
+    "size": 10,
+    "title": "Ant kraiko laikomų vištų kiaušiniai WELL DONE, A klasė, 1 dėž. (10 vnt.)",
+    "was": 2.59,
+    "url": "https://www.maxima.lt/pasiulymai"
+   },
+   "sviestas": {
+    "price": 0.99,
+    "size": 200,
+    "title": "Sviestas SAULĖS PIEVOS, 82 % rieb., 200 g",
+    "was": 1.19,
     "url": "https://www.maxima.lt/pasiulymai"
    },
    "suris": {
-    "price": 1.79,
-    "size": 150,
-    "title": "Puskietis fermentinis DVARO sūris riekelėmis, 50 % rieb. s. m., 150 g",
-    "was": 1.99,
+    "price": 1.46,
+    "size": 100,
+    "title": "Tarkuotas kietasis sūris DŽIUGAS, 40 % rieb. s. m., 100 g",
+    "was": 2.09,
     "url": "https://www.maxima.lt/pasiulymai"
    },
-   "ryziai": {
-    "price": 2.89,
-    "size": 800,
-    "title": "Ryžiai BASMATI CROWN of HIMALAYA, 800 g",
-    "was": 3.29,
+   "grikiai": {
+    "price": 2.29,
+    "size": 100,
+    "title": "Grikiai, WELL DONE, 1 dėž. (8 pak. × 100 g)",
+    "was": 2.69,
     "url": "https://www.maxima.lt/pasiulymai"
    },
-   "avizos": {
+   "miltai": {
+    "price": 1.39,
+    "size": 2000,
+    "title": "Kvietiniai miltai MALSENA, a. r., 550 D, 2 kg",
+    "was": 1.79,
+    "url": "https://www.maxima.lt/pasiulymai"
+   },
+   "aliejus": {
     "price": 2.49,
-    "size": 1500,
-    "title": "Visų grūdo dalių avižiniai dribsniai; kapotos avižos MALSENA, 2 rūšių, 1,2–1,5 kg",
-    "was": 2.99,
+    "size": 1000,
+    "title": "Saulėgrąžų aliejus NATURA, 1 l",
+    "was": 2.89,
     "url": "https://www.maxima.lt/pasiulymai"
    },
-   "kumpis": {
-    "price": 2.99,
-    "size": 90,
-    "title": "Virtas kalakutienos; kiaulienos; vištienos kumpis BIOVELA, 3 rūšių, I r.; a. r., 2 pak. × 90 g",
+   "alyvuogiu_aliejus": {
+    "price": 7.99,
+    "size": 750,
+    "title": "Ypač grynas alyvuogių aliejus SPARTA GROVES, 750 ml",
+    "was": 10.49,
     "url": "https://www.maxima.lt/pasiulymai"
    }
   },
@@ -543,7 +577,7 @@
    "medus": {
     "price": 9.99,
     "size": 500,
-    "title": "Deluxe Akacijų medus su koriu, 500 g",
+    "title": "DELUXE Akacijų medus su koriu, 500 g",
     "url": "https://www.lidl.lt/p/deluxe-akaciju-medus-su-koriu/p11030805"
    },
    "imbieras": {

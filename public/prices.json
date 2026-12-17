@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-16T14:35:53.935Z",
+ "generated": "2026-12-17T10:05:54.457Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-16T14:35:53.935Z",
+   "updated": "2026-12-17T10:05:54.457Z",
    "found": 66,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-16T14:35:53.935Z",
-   "found": 15,
+   "updated": "2026-12-17T10:05:54.457Z",
+   "found": 16,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-16T14:35:53.935Z",
+   "updated": "2026-12-17T10:05:54.457Z",
    "found": 6,
    "total": 79,
    "partial": true
@@ -317,7 +317,7 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/ekolog-vistienos-krutineles-file-rimi-260-g/p/815168"
    },
    "kalakutienos_farsas": {
-    "price": 3.79,
+    "price": 3.99,
     "size": 500,
     "title": "Kalakutienos faršas RIMI, 500 g",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/malta-mesa/kalakutienos-farsas-rimi-500-g/p/809287"
@@ -361,17 +361,16 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/augaliniai-produktai/augaliniai-gerimai/augaliniai-gerimai/ekol-avizu-gerimas-salling-veggie-1-l/p/816757"
    },
    "batonas": {
-    "price": 0.79,
-    "size": 500,
-    "title": "Raikytas pieniškas XXL batonas, 500 g",
-    "was": 0.99,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-pieniskas-xxl-batonas-500-g/p/998793"
+    "price": 0.32,
+    "size": 300,
+    "title": "Raikytas batonas RIMI SMART, 300 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-batonas-rimi-smart-300-g/p/814929"
    },
    "lesiai": {
-    "price": 1.79,
-    "size": 500,
-    "title": "Lęšiai SKANĖJA, 500 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/ankstiniai/lesiai-skaneja-500-g/p/146710"
+    "price": 1.35,
+    "size": 400,
+    "title": "Skaldyti raudonieji lęšiai RIMI, 400 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/ankstiniai/skaldyti-raudonieji-lesiai-rimi-400-g/p/816261"
    },
    "avinzirniai": {
     "price": 1.19,
@@ -524,6 +523,13 @@
     "size": 2000,
     "title": "Kvietiniai miltai MALSENA, a. r., 550 D, 2 kg",
     "was": 1.79,
+    "url": "https://www.maxima.lt/pasiulymai"
+   },
+   "cukrus": {
+    "price": 0.69,
+    "size": 1000,
+    "title": "PANEVĖŽIO cukrus PLIUS, 1 kg",
+    "was": 0.85,
     "url": "https://www.maxima.lt/pasiulymai"
    },
    "aliejus": {

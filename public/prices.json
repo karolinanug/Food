@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-17T10:05:54.457Z",
+ "generated": "2026-12-18T09:50:47.775Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-17T10:05:54.457Z",
+   "updated": "2026-12-18T09:50:47.775Z",
    "found": 66,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-17T10:05:54.457Z",
+   "updated": "2026-12-18T09:50:47.775Z",
    "found": 16,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-17T10:05:54.457Z",
+   "updated": "2026-12-18T09:50:47.775Z",
    "found": 6,
    "total": 79,
    "partial": true
@@ -286,11 +286,11 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/moliugai-ir-cukinijos/ekol-zalios-cukinijos-rimi-eco-1-vnt-/p/916576"
    },
    "brokoliai": {
-    "price": 1.49,
-    "size": 250,
-    "title": "Ekologiškas brokolis Rimi Eco, 1 vnt",
-    "was": 1.95,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/kopustai/ekologiskas-brokolis-rimi-eco-1-vnt/p/947069"
+    "price": 2.99,
+    "size": 500,
+    "title": "Žied. kopūstai ir brokoliai RIMI, 1 kl, 500 g",
+    "was": 3.89,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/kopustai/zied-kopustai-ir-brokoliai-rimi-1-kl-500-g/p/815354"
    },
    "spinatai": {
     "price": 1.89,
@@ -361,16 +361,17 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/augaliniai-produktai/augaliniai-gerimai/augaliniai-gerimai/ekol-avizu-gerimas-salling-veggie-1-l/p/816757"
    },
    "batonas": {
-    "price": 0.32,
-    "size": 300,
-    "title": "Raikytas batonas RIMI SMART, 300 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-batonas-rimi-smart-300-g/p/814929"
+    "price": 0.79,
+    "size": 500,
+    "title": "Raikytas pieniškas XXL batonas, 500 g",
+    "was": 0.99,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-pieniskas-xxl-batonas-500-g/p/998793"
    },
    "lesiai": {
-    "price": 1.35,
-    "size": 400,
-    "title": "Skaldyti raudonieji lęšiai RIMI, 400 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/ankstiniai/skaldyti-raudonieji-lesiai-rimi-400-g/p/816261"
+    "price": 1.79,
+    "size": 500,
+    "title": "Lęšiai SKANĖJA, 500 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/ankstiniai/lesiai-skaneja-500-g/p/146710"
    },
    "avinzirniai": {
     "price": 1.19,

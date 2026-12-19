@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-18T09:50:47.775Z",
+ "generated": "2026-12-19T09:25:47.811Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-18T09:50:47.775Z",
-   "found": 66,
+   "updated": "2026-12-19T09:25:47.811Z",
+   "found": 65,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-18T09:50:47.775Z",
+   "updated": "2026-12-19T09:25:47.811Z",
    "found": 16,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-18T09:50:47.775Z",
-   "found": 6,
+   "updated": "2026-12-19T09:25:47.811Z",
+   "found": 9,
    "total": 79,
    "partial": true
   },
@@ -274,10 +274,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 1.89,
-    "size": 200,
-    "title": "Mažosios paprikos RIMI, 1 kl., 200 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/mazosios-paprikos-rimi-1-kl-200-g/p/296792"
+    "price": 1,
+    "size": 1000,
+    "title": "Raudonos aitriosios paprikos, 1kl.,1kg",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raudonos-aitriosios-paprikos-1kl-1kg/p/210112"
    },
    "cukinijos": {
     "price": 1.99,
@@ -366,12 +366,6 @@
     "title": "Raikytas pieniškas XXL batonas, 500 g",
     "was": 0.99,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-pieniskas-xxl-batonas-500-g/p/998793"
-   },
-   "lesiai": {
-    "price": 1.79,
-    "size": 500,
-    "title": "Lęšiai SKANĖJA, 500 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/ankstiniai/lesiai-skaneja-500-g/p/146710"
    },
    "avinzirniai": {
     "price": 1.19,
@@ -556,6 +550,13 @@
     "was": 0.89,
     "url": "https://www.lidl.lt/p/plautos-bulves/p11214367"
    },
+   "morkos": {
+    "price": 0.29,
+    "size": 1000,
+    "title": "Morkos, 1 kg",
+    "was": 0.59,
+    "url": "https://www.lidl.lt/p/morkos/p11151140"
+   },
    "pomidorai": {
     "price": 1.99,
     "size": 500,
@@ -564,10 +565,11 @@
     "url": "https://www.lidl.lt/p/vynuoginiai-pomidorai-su-sakelemis/p11151085"
    },
    "lasisa": {
-    "price": 13.99,
+    "price": 11.99,
     "size": 1000,
-    "title": "Lašišų filė žolelių ir česnakų marinate, 1 kg",
-    "url": "https://www.lidl.lt/p/lasisu-file-zoleliu-ir-cesnaku-marinate/p11313027"
+    "title": "ŠVIEŽIA ŽUVIS Atlantinės lašišos filė, 1 kg",
+    "was": 16.99,
+    "url": "https://www.lidl.lt/p/sviezia-zuvis-atlantines-lasisos-file/p11461522"
    },
    "silke": {
     "price": 6.99,
@@ -575,11 +577,23 @@
     "title": "Silkės filė Matjes, 320 g",
     "url": "https://www.lidl.lt/p/silkes-file-matjes/p11312705"
    },
+   "grietine": {
+    "price": 1.99,
+    "size": 500,
+    "title": "Grietinė, 500 g",
+    "url": "https://www.lidl.lt/p/grietine/p11461626"
+   },
    "medus": {
     "price": 9.99,
     "size": 500,
     "title": "DELUXE Akacijų medus su koriu, 500 g",
     "url": "https://www.lidl.lt/p/deluxe-akaciju-medus-su-koriu/p11030805"
+   },
+   "aliejus": {
+    "price": 1.79,
+    "size": 900,
+    "title": "Saulėgrąžų aliejus, 900 ml",
+    "url": "https://www.lidl.lt/p/saulegrazu-aliejus/p11454495"
    },
    "imbieras": {
     "price": 2.99,

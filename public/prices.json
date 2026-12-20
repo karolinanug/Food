@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-19T09:25:47.811Z",
+ "generated": "2026-12-20T09:33:47.069Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-19T09:25:47.811Z",
-   "found": 65,
+   "updated": "2026-12-20T09:33:47.069Z",
+   "found": 66,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-19T09:25:47.811Z",
+   "updated": "2026-12-20T09:33:47.069Z",
    "found": 16,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-19T09:25:47.811Z",
+   "updated": "2026-12-20T09:33:47.069Z",
    "found": 9,
    "total": 79,
    "partial": true
@@ -153,10 +153,11 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/pienas/pasterizuotas-pienas/pienas-rimi-smart-2-5-1-l/p/814150"
    },
    "varske": {
-    "price": 0.69,
-    "size": 180,
-    "title": "Liesa varškė RIMI SMART, 0,5 % rieb., 180 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/varskes-produktai/varske/liesa-varske-rimi-smart-0-5-rieb-180-g/p/813690"
+    "price": 1.86,
+    "size": 1000,
+    "title": "Džiovintas DVARO varškės sūris, 20 %, 1 kg",
+    "was": 29.19,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/varskes-produktai/varskes-suriai/dziovintas-dvaro-varskes-suris-20-1-kg/p/225630"
    },
    "kiausiniai": {
     "price": 2.35,
@@ -274,10 +275,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 1,
-    "size": 1000,
-    "title": "Raudonos aitriosios paprikos, 1kl.,1kg",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raudonos-aitriosios-paprikos-1kl-1kg/p/210112"
+    "price": 1.89,
+    "size": 200,
+    "title": "Mažosios paprikos RIMI, 1 kl., 200 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/mazosios-paprikos-rimi-1-kl-200-g/p/296792"
    },
    "cukinijos": {
     "price": 1.99,
@@ -361,11 +362,16 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/augaliniai-produktai/augaliniai-gerimai/augaliniai-gerimai/ekol-avizu-gerimas-salling-veggie-1-l/p/816757"
    },
    "batonas": {
-    "price": 0.79,
+    "price": 0.32,
+    "size": 300,
+    "title": "Raikytas batonas RIMI SMART, 300 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-batonas-rimi-smart-300-g/p/814929"
+   },
+   "lesiai": {
+    "price": 1.79,
     "size": 500,
-    "title": "Raikytas pieniškas XXL batonas, 500 g",
-    "was": 0.99,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/batonas/raikytas-pieniskas-xxl-batonas-500-g/p/998793"
+    "title": "Lęšiai SKANĖJA, 500 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/ankstiniai/lesiai-skaneja-500-g/p/146710"
    },
    "avinzirniai": {
     "price": 1.19,

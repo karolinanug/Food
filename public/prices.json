@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-20T09:33:47.069Z",
+ "generated": "2026-12-21T10:52:56.835Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-20T09:33:47.069Z",
+   "updated": "2026-12-21T10:52:56.835Z",
    "found": 66,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-20T09:33:47.069Z",
+   "updated": "2026-12-21T10:52:56.835Z",
    "found": 16,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-20T09:33:47.069Z",
-   "found": 9,
+   "updated": "2026-12-21T10:52:56.835Z",
+   "found": 5,
    "total": 79,
    "partial": true
   },
@@ -85,10 +85,11 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/konservuotas-maistas/konservuoti-pomidorai/pomidoru-gabaliukai-rimi-smart-400-g/p/811405"
    },
    "pievagrybiai": {
-    "price": 2.79,
-    "size": 500,
-    "title": "Pievagrybiai GRILL, 500 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/grybai/pievagrybiai-grill-500-g/p/966993"
+    "price": 1.11,
+    "size": 250,
+    "title": "Pievagrybiai RIMI, 250 g",
+    "was": 1.55,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/grybai/pievagrybiai-rimi-250-g/p/297915"
    },
    "obuoliai": {
     "price": 0.5,
@@ -287,11 +288,11 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/moliugai-ir-cukinijos/ekol-zalios-cukinijos-rimi-eco-1-vnt-/p/916576"
    },
    "brokoliai": {
-    "price": 2.99,
-    "size": 500,
-    "title": "Žied. kopūstai ir brokoliai RIMI, 1 kl, 500 g",
-    "was": 3.89,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/kopustai/zied-kopustai-ir-brokoliai-rimi-1-kl-500-g/p/815354"
+    "price": 1.19,
+    "size": 350,
+    "title": "Brokolis RIMI, 350 g",
+    "was": 1.69,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/kopustai/brokolis-rimi-350-g/p/978280"
    },
    "spinatai": {
     "price": 1.89,
@@ -549,13 +550,6 @@
    }
   },
   "lidl": {
-   "bulves": {
-    "price": 0.69,
-    "size": 1000,
-    "title": "Plautos bulvės, 1 kg",
-    "was": 0.89,
-    "url": "https://www.lidl.lt/p/plautos-bulves/p11214367"
-   },
    "morkos": {
     "price": 0.29,
     "size": 1000,
@@ -563,25 +557,12 @@
     "was": 0.59,
     "url": "https://www.lidl.lt/p/morkos/p11151140"
    },
-   "pomidorai": {
-    "price": 1.99,
-    "size": 500,
-    "title": "Vynuoginiai pomidorai su šakelėmis, 500 g",
-    "was": 3.99,
-    "url": "https://www.lidl.lt/p/vynuoginiai-pomidorai-su-sakelemis/p11151085"
-   },
    "lasisa": {
     "price": 11.99,
     "size": 1000,
     "title": "ŠVIEŽIA ŽUVIS Atlantinės lašišos filė, 1 kg",
     "was": 16.99,
     "url": "https://www.lidl.lt/p/sviezia-zuvis-atlantines-lasisos-file/p11461522"
-   },
-   "silke": {
-    "price": 6.99,
-    "size": 320,
-    "title": "Silkės filė Matjes, 320 g",
-    "url": "https://www.lidl.lt/p/silkes-file-matjes/p11312705"
    },
    "grietine": {
     "price": 1.99,
@@ -600,12 +581,6 @@
     "size": 900,
     "title": "Saulėgrąžų aliejus, 900 ml",
     "url": "https://www.lidl.lt/p/saulegrazu-aliejus/p11454495"
-   },
-   "imbieras": {
-    "price": 2.99,
-    "size": 500,
-    "title": "Imbierinė tešla su medumi ir mandarinais, 500 g",
-    "url": "https://www.lidl.lt/p/imbierine-tesla-su-medumi-ir-mandarinais/p11312948"
    }
   },
   "iki": {

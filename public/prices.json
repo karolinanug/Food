@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-22T10:29:23.495Z",
+ "generated": "2026-12-23T10:25:55.880Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-22T10:29:23.495Z",
+   "updated": "2026-12-23T10:25:55.880Z",
    "found": 66,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-22T10:29:23.495Z",
+   "updated": "2026-12-23T10:25:55.880Z",
    "found": 16,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-22T10:29:23.495Z",
+   "updated": "2026-12-23T10:25:55.880Z",
    "found": 5,
    "total": 79,
    "partial": true

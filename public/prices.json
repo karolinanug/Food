@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-24T10:40:41.396Z",
+ "generated": "2026-12-25T10:48:13.513Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-24T10:40:41.396Z",
-   "found": 66,
+   "updated": "2026-12-25T10:48:13.513Z",
+   "found": 67,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-24T10:40:41.396Z",
-   "found": 16,
+   "updated": "2026-12-25T10:48:13.513Z",
+   "found": 15,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-24T10:40:41.396Z",
+   "updated": "2026-12-25T10:48:13.513Z",
    "found": 5,
    "total": 79,
    "partial": true
@@ -72,11 +72,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/kopustai/lietuviski-baltaguziai-kopustai-1-kg/p/244676"
    },
    "agurkai": {
-    "price": 0.95,
-    "size": 300,
-    "title": "Ilgavaisis agurkas RIMI, 300g",
-    "was": 0.99,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/agurkai/ilgavaisis-agurkas-rimi-300g/p/815307"
+    "price": 1.99,
+    "size": 370,
+    "title": "Marin. agurkai RIMI, 2 - 5 cm, 670 g / 370 g",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/konservuotas-maistas/konservuoti-agurkai/marin-agurkai-rimi-2---5-cm-670-g-370-g/p/802446"
    },
    "pomidorai": {
     "price": 0.89,
@@ -92,10 +91,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/grybai/pievagrybiai-rimi-250-g/p/297915"
    },
    "obuoliai": {
-    "price": 0.5,
+    "price": 0.99,
     "size": 1000,
-    "title": "Obuoliai Champion, 1 kl., 1 kg",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/vaisiai-ir-uogos/obuoliai-/obuoliai-champion-1-kl-1-kg/p/269163"
+    "title": "Obuoliai RED JONAPRINCE, 1 kl.,1kg",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/vaisiai-ir-uogos/obuoliai-/obuoliai-red-jonaprince-1-kl-1kg/p/955108"
    },
    "kiaulienos_farsas": {
     "price": 0.85,
@@ -120,6 +119,12 @@
     "size": 200,
     "title": "Š. rūk. kiaul. šoninės kubeliai MORLINY, 200g",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/saltai-rukyti-mesos-gaminiai/s-ruk-kiaul-sonines-kubeliai-morliny-200g/p/999202"
+   },
+   "vist_blauzdeles": {
+    "price": 3.33,
+    "size": 1000,
+    "title": "K.r. vištų blauzdelės MORLINY vak., I r., 1kg",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/karstai-rukyti-mesos-gaminiai/k-r-vistu-blauzdeles-morliny-vak-i-r-1kg/p/287065"
    },
    "lasisa": {
     "price": 3.39,
@@ -276,10 +281,11 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 1.89,
-    "size": 200,
-    "title": "Mažosios paprikos RIMI, 1 kl., 200 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/mazosios-paprikos-rimi-1-kl-200-g/p/296792"
+    "price": 1.29,
+    "size": 150,
+    "title": "Besėkl. užkandžių paprikos Snack, 150g",
+    "was": 1.59,
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/besekl-uzkandziu-paprikos-snack-150g/p/819612"
    },
    "cukinijos": {
     "price": 1.99,
@@ -525,13 +531,6 @@
     "size": 2000,
     "title": "Kvietiniai miltai MALSENA, a. r., 550 D, 2 kg",
     "was": 1.79,
-    "url": "https://www.maxima.lt/pasiulymai"
-   },
-   "cukrus": {
-    "price": 0.69,
-    "size": 1000,
-    "title": "PANEVĖŽIO cukrus PLIUS, 1 kg",
-    "was": 0.85,
     "url": "https://www.maxima.lt/pasiulymai"
    },
    "aliejus": {

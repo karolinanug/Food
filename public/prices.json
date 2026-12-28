@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-27T10:30:06.141Z",
+ "generated": "2026-12-28T11:52:26.711Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-27T10:30:06.141Z",
-   "found": 67,
+   "updated": "2026-12-28T11:52:26.711Z",
+   "found": 66,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-27T10:30:06.141Z",
+   "updated": "2026-12-28T11:52:26.711Z",
    "found": 15,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-27T10:30:06.141Z",
-   "found": 7,
+   "updated": "2026-12-28T11:52:26.711Z",
+   "found": 5,
    "total": 79,
    "partial": true
   },
@@ -120,12 +120,6 @@
     "size": 200,
     "title": "Š. rūk. kiaul. šoninės kubeliai MORLINY, 200g",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/saltai-rukyti-mesos-gaminiai/s-ruk-kiaul-sonines-kubeliai-morliny-200g/p/999202"
-   },
-   "vist_blauzdeles": {
-    "price": 3.33,
-    "size": 1000,
-    "title": "K.r. vištų blauzdelės MORLINY vak., I r., 1kg",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/karstai-rukyti-mesos-gaminiai/k-r-vistu-blauzdeles-morliny-vak-i-r-1kg/p/287065"
    },
    "lasisa": {
     "price": 3.39,
@@ -282,11 +276,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus/saulegrazu-aliejus-rimi-smart-1-l/p/804284"
    },
    "paprikos": {
-    "price": 1.29,
-    "size": 150,
-    "title": "Besėkl. užkandžių paprikos Snack, 150g",
-    "was": 1.59,
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/besekl-uzkandziu-paprikos-snack-150g/p/819612"
+    "price": 1,
+    "size": 1000,
+    "title": "Raudonos aitriosios paprikos, 1kl.,1kg",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/raudonos-aitriosios-paprikos-1kl-1kg/p/210112"
    },
    "cukinijos": {
     "price": 1.99,
@@ -550,20 +543,6 @@
    }
   },
   "lidl": {
-   "morkos": {
-    "price": 0.29,
-    "size": 1000,
-    "title": "Morkos, 1 kg",
-    "was": 0.59,
-    "url": "https://www.lidl.lt/p/morkos/p11151140"
-   },
-   "lasisa": {
-    "price": 11.99,
-    "size": 1000,
-    "title": "ŠVIEŽIA ŽUVIS Atlantinės lašišos filė, 1 kg",
-    "was": 16.99,
-    "url": "https://www.lidl.lt/p/sviezia-zuvis-atlantines-lasisos-file/p11461522"
-   },
    "grietine": {
     "price": 0.99,
     "size": 200,
@@ -588,11 +567,11 @@
     "title": "DELUXE Akacijų medus su koriu, 500 g",
     "url": "https://www.lidl.lt/p/deluxe-akaciju-medus-su-koriu/p11030805"
    },
-   "aliejus": {
-    "price": 1.79,
-    "size": 900,
-    "title": "Saulėgrąžų aliejus, 900 ml",
-    "url": "https://www.lidl.lt/p/saulegrazu-aliejus/p11454495"
+   "kumpis": {
+    "price": 3.99,
+    "size": 150,
+    "title": "DELUXE Serrano kumpis „Gran Reserva“, 150 g",
+    "url": "https://www.lidl.lt/p/deluxe-serrano-kumpis-gran-reserva/p11274013"
    }
   },
   "iki": {

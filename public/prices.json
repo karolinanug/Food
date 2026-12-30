@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-29T11:19:25.152Z",
+ "generated": "2026-12-30T10:56:18.374Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-29T11:19:25.152Z",
-   "found": 67,
+   "updated": "2026-12-30T10:56:18.374Z",
+   "found": 65,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-29T11:19:25.152Z",
+   "updated": "2026-12-30T10:56:18.374Z",
    "found": 10,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-29T11:19:25.152Z",
+   "updated": "2026-12-30T10:56:18.374Z",
    "found": 5,
    "total": 79,
    "partial": true
@@ -41,7 +41,7 @@
     "loose": true
    },
    "morkos": {
-    "price": 0.33,
+    "price": 0.34,
     "size": 1000,
     "title": "Lietuviškos plautos morkos, 1 kg",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/morkos/lietuviskos-plautos-morkos-1-kg/p/272768"
@@ -119,12 +119,6 @@
     "title": "Š. rūk. kiaul. šoninės kubeliai MORLINY, 200g",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/saltai-rukyti-mesos-gaminiai/s-ruk-kiaul-sonines-kubeliai-morliny-200g/p/999202"
    },
-   "vist_blauzdeles": {
-    "price": 3.33,
-    "size": 1000,
-    "title": "K.r. vištų blauzdelės MORLINY vak., I r., 1kg",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/karstai-rukyti-mesos-gaminiai/k-r-vistu-blauzdeles-morliny-vak-i-r-1kg/p/287065"
-   },
    "lasisa": {
     "price": 3.39,
     "size": 160,
@@ -137,12 +131,6 @@
     "size": 1000,
     "title": "Atlant. silkių filė su priesk. aliejuje, 1 kg",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-zuvies-gaminiai/silkes-ir-ju-gaminiai-/atlant-silkiu-file-su-priesk-aliejuje-1-kg/p/900856"
-   },
-   "grietine": {
-    "price": 1.49,
-    "size": 400,
-    "title": "Grietinė RIMI SMART, 30 % rieb., 400 g",
-    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/grietine-ir-grietinele/grietine-/grietine-rimi-smart-30-rieb-400-g/p/814672"
    },
    "kefyras": {
     "price": 1.49,
@@ -353,9 +341,10 @@
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/jogurtai-ir-desertai/geriamieji-jogurtai/naturalus-jogurtas-rimi-smart-be-lakt-1kg/p/815148"
    },
    "mocarela": {
-    "price": 1.29,
+    "price": 0.79,
     "size": 125,
     "title": "Mocarelos sūris FORMAGIA 125g",
+    "was": 1.29,
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fetos-ir-mocarelos-suriai/mocarelos-suris-formagia-125g/p/292575"
    },
    "aviziu_gerimas": {

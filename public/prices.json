@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-31T11:16:19.392Z",
+ "generated": "2027-01-01T11:26:09.175Z",
  "stores": {
   "rimi": {
-   "updated": "2026-12-31T11:16:19.392Z",
-   "found": 67,
+   "updated": "2027-01-01T11:26:09.175Z",
+   "found": 68,
    "total": 79
   },
   "barbora": {
-   "updated": "2026-12-31T11:16:19.392Z",
+   "updated": "2027-01-01T11:26:09.175Z",
    "found": 11,
    "total": 79,
    "partial": true
   },
   "lidl": {
-   "updated": "2026-12-31T11:16:19.392Z",
+   "updated": "2027-01-01T11:26:09.175Z",
    "found": 5,
    "total": 79,
    "partial": true
@@ -118,6 +118,12 @@
     "size": 200,
     "title": "Š. rūk. kiaul. šoninės kubeliai MORLINY, 200g",
     "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/saltai-rukyti-mesos-gaminiai/s-ruk-kiaul-sonines-kubeliai-morliny-200g/p/999202"
+   },
+   "vist_file": {
+    "price": 4.01,
+    "size": 1000,
+    "title": "K.r. vištų šlaunelės MORLINY vak., I r., 1kg",
+    "url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/apdorotos-mesos-ir-paukstienos-gaminiai-/karstai-rukyti-mesos-gaminiai/k-r-vistu-slauneles-morliny-vak-i-r-1kg/p/287069"
    },
    "vist_blauzdeles": {
     "price": 3.33,
